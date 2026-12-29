@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: The aosPB Project
      SPDX-License-Identifier: Apache-2.0
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="512dp"
-    android:height="260dp"
-    android:viewportWidth="512"
-    android:viewportHeight="260">
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="44"
+    android:viewportHeight="44">
 
+    <!-- "aos" pixel-art wordmark (adapts to Light/Dark theme) -->
     <path
-        android:fillColor="@color/lineage_accent"
-        android:pathData="M416,128a39.92,39.92,0,0,0-31.11,14.87l-1.5-.6A294.79,294.79,0,0,0,336,128.14s0-.09,0-.14a80,80,0,1,0-160,0s0,.09,0,.13l-1.72
-.38 a293.48,293.48,0,0,0-45.67,13.76l-1.5 .6
-a40,40,0,1,0,7.39,14.28h0a277.33,277.33,0,0,1,43.1-13,80,80,0,0,0,156.73,0,277.3,277.3,0,0,1,43.11,13h0A40,40,0,1,0,416,128ZM96,192a24,24,0,1,1,24-24A24,24,0,0,1,96,192Zm160,0a64,64,0,1,1,64-64A64.07,64.07,0,0,1,256,192Zm160,0a24,24,0,1,1,24-24A24,24,0,0,1,416,192ZM288,128a32,32,0,1,1-32-32A32,32,0,0,1,288,128Z" />
+        android:fillColor="?android:attr/colorForeground"
+        android:pathData="M6,20h4v1h-4z M9,21h2v4h-2z M6,22h3v1h-3z M5,23h2v1h-2z M6,24h3v1h-3z M13,20h4v1h-4z M12,21h2v3h-2z M16,21h2v3h-2z M13,24h4v1h-4z M20,20h5v1h-5z M19,21h2v1h-2z M20,22h4v1h-4z M23,23h2v1h-2z M19,24h5v1h-5z" />
+
+    <!-- "pb" pixel-art wordmark (aosPB blue) -->
+    <path
+        android:fillColor="#0066FF"
+        android:pathData="M26,20h2v6h-2z M28,20h3v1h-3z M30,21h2v2h-2z M28,23h3v1h-3z M33,18h2v7h-2z M35,20h3v1h-3z M37,21h2v3h-2z M35,24h3v1h-3z" />
 </vector>
